@@ -37,20 +37,6 @@ If you have more than one coat pack, drag them all in one at a time. Each one ge
 
 The coat should now look right on your horse.
 
-## If you want to spawn the horse
-
-For Rocky Pebble, paste this in chat:
-
-```
-/summon swemaddendum:knabstrupper ~ ~ ~ {Texture:"template/knabstrupper/knabstrupper_rocky.png"}
-```
-
-For Daisy, paste this in chat:
-
-```
-/summon swemaddendum:mustang ~ ~ ~ {Texture:"template/mustang/mustang_daisy.png"}
-```
-
 ## When you are done
 
 Click **Close app** on the browser page, or **Quit** in the small window.
